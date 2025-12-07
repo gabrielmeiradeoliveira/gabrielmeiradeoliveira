@@ -1,53 +1,43 @@
+# E aí! Eu sou o Gabriel 👋
+
 <img align="right" width="300" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador">
 
-```JAVASCRIPT
-import Desenvolvedor from "gabrielmeiradeoliveira";
+Desenvolvedor Backend focado em C# e Java. Trabalho com APIs, microsserviços e bancos de dados. Busco escrever código que seja simples de entender e fácil de manter.
 
-class SobreMim extends Desenvolvedor {
-  nome = "Gabriel Meira de Oliveira";
-  area = "Full-Stack";
-}
+<br clear="right"/>
 
-class Skills extends Desenvolvedor {
-  backend = ["C#", "Java"];
-  frontend = ["JavaScript, "TypeScript"];
-  frameworks = [".Net Core", "Spring Boot", "React.Js", "React Native"];
-  bancodedados = ["SQL Server", "MySQL", "PostgreSQL", "BigQuery", "Firebase"];
-}
+## Tech Stack
 
-```
+**Linguagens & Frameworks**
+- C# / .NET Core
+- Java / Spring Boot
 
-## Status
+**Bancos de Dados**
+- SQL Server, MySQL, PostgreSQL
+- BigQuery
 
-<table>
-  <tr>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api?username=gabrielmeiradeoliveira&theme=dark&hide_border=false&include_all_commits=true&count_private=true"
-        alt="Github stats"
-      />
-    </td>
-    <td>
-      <img
-        align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielmeiradeoliveira&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
-        alt="Github stats"
-      />
-    </td>
-    <td>
-      <br />
-      <img
-        align="left"
-        src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielmeiradeoliveira&theme=dark&hide_border=false"
-        alt="Github stats"
-      />
-    </td>
-  </tr>
-</table>
-<br />
+**Ferramentas**
+- Git
+- Docker
+- REST APIs
+- Microsserviços
 
-[linkedin]: https://www.linkedin.com/in/gabriel-meira-de-oliveira/
+## GitHub Stats
 
-## Rede sociais
-👔 [LinkedIn][linkedin]
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielmeiradeoliveira&theme=tokyonight" alt="GitHub Streak"/>
+</div>
+
+## Contato
+
+<div align="center">
+  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-meira-de-oliveira/)
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=gabrielmeiradeoliveira&color=blue&style=flat-square" alt="Profile views"/>
+</div>
