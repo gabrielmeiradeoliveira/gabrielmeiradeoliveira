@@ -1,43 +1,43 @@
-# E aí! Eu sou o Gabriel 👋
+# 👨‍💻 Gabriel Meira de Oliveira
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador">
+<p align="center">
+Backend engineer — C# (.NET) / Java (Spring Boot)
+</p>
 
-Desenvolvedor Backend focado em C# e Java. Trabalho com APIs, microsserviços e bancos de dados. Busco escrever código que seja simples de entender e fácil de manter.
-
-<br clear="right"/>
-
-## Tech Stack
-
-**Linguagens & Frameworks**
-- C# / .NET Core
-- Java / Spring Boot
-
-**Bancos de Dados**
-- SQL Server, MySQL, PostgreSQL
-- BigQuery
-
-**Ferramentas**
-- Git
-- Docker
-- REST APIs
-- Microsserviços
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielmeiradeoliveira&theme=tokyonight" alt="GitHub Streak"/>
-</div>
-
-## Contato
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-meira-de-oliveira/)
-
-</div>
+<p align="center">
+Construindo sistemas backend e explorando arquitetura na prática
+</p>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=gabrielmeiradeoliveira&color=blue&style=flat-square" alt="Profile views"/>
-</div>
+<p align="center">
+
+<img src="https://img.shields.io/badge/C%23_.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white" />
+<img src="https://img.shields.io/badge/Java_Spring-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielmeiradeoliveira&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriel-meira-de-oliveira/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
