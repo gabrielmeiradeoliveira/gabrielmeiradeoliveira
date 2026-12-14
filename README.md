@@ -1,173 +1,100 @@
-<div align="center">
+ <div align="center">
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Gabriel Meira de Oliveira
+# Gabriel Meira de Oliveira
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=49AEF7&center=true&vCenter=true&width=435&lines=C%23+%E2%80%A2+.NET+%E2%80%A2+Java+%E2%80%A2+Spring+Boot;PostgreSQL+%E2%80%A2+SQL+Server+;Docker+%E2%80%A2+APIs+REST+%E2%80%A2+Microsservi%C3%A7os;Sempre+aprendendo+algo+novo" alt="Typing SVG" /></a>
+### Backend Developer | Java • Spring Boot • C# • .NET
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=539BF5&center=true&vCenter=true&width=650&lines=Backend+Development;Java+%7C+Spring+Boot;C%23+%7C+.NET;REST+APIs+%7C+SQL+Server;Building+and+Learning+Every+Day" alt="Typing SVG" />
 
-<br>
-
-Construindo APIs, aplicações backend e explorando arquitetura de software.
-
-</div>
-
----
-
-# 💻 `Gabriel.cs`
-
-```csharp
-public sealed class Gabriel : BackendDeveloper
-{
-    public string Name => "Gabriel Meira de Oliveira";
-
-    public string Role => "Backend Developer";
-
-    public string[] Languages =>
-    [
-        "C#",
-        "Java",
-        "SQL",
-        "JavaScript",
-        "TypeScript"
-    ];
-
-    public string[] Backend =>
-    [
-        ".NET",
-        "ASP.NET Core",
-        "Spring Boot",
-        "Node.js"
-    ];
-
-    public string[] Databases =>
-    [
-        "PostgreSQL",
-        "SQL Server"
-    ];
-
-    public string[] Tools =>
-    [
-        "Docker",
-        "Git",
-        "GitHub",
-        "VS Code"
-    ];
-
-    public string[] Interests =>
-    [
-        "Arquitetura de Software",
-        "APIs REST",
-        "Microsserviços",
-        "Cloud",
-        "Performance"
-    ];
-
-    public override string ToString()
-        => "Always building.";
-}
-```
-
----
-
-# ⚡ Tech Stack
-
-<div align="center">
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,nodejs"/>
-
-### Banco de Dados
-
-<img src="https://skillicons.dev/icons?i=postgres"/>
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=sqlserver"/>
-
-### Ferramentas
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode"/>
+<p>
+  <a href="https://github.com/gabrielmeiradeoliveira">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="SEU_LINKEDIN_AQUI">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-# 📊 GitHub Analytics
+## About Me
+
+I'm a backend developer focused on building structured, scalable, and efficient applications.
+
+My main areas of interest are **Java with Spring Boot** and **C# with .NET**. I'm constantly improving my knowledge of software architecture, REST APIs, databases, and backend development best practices.
+
+## Tech Stack
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabrielmeiradeoliveira&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+**Languages & Frameworks**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielmeiradeoliveira&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet" alt="Java, Spring Boot, C# and .NET"/>
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman,idea,vscode" alt="Docker, Git, GitHub, Postman, IntelliJ and VS Code"/>
 
 </div>
 
+---
+
+## GitHub Statistics
+
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielmeiradeoliveira&theme=tokyonight&hide_border=true"/>
+<img height="165em" src="https://gitshine.com/api?username=gabrielmeiradeoliveira&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielmeiradeoliveira&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=gabrielmeiradeoliveira&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-# 💻 Terminal
-
-```bash
-PS C:\Users\Gabriel> dotnet run
-
-Building...
-
-info: Application started successfully.
-
-Now listening on:
-https://localhost:5001
-
-PS C:\Users\Gabriel>
-```
-
----
-
-# 🚀 Atualmente
-
-```text
-✔ Desenvolvendo APIs REST
-
-✔ Aprimorando conhecimentos em .NET
-
-✔ Evoluindo em Java e Spring Boot
-
-✔ Explorando Docker
-
-✔ Estudando Microsserviços
-
-✔ Arquitetura de Software
-```
-
----
+## 3D Contribution Graph
 
 <div align="center">
 
-## 🌎 Contato
+<img src="./profile-3d-contrib/profile-green-animate.svg" alt="GitHub 3D Contribution Graph" width="100%"/>
 
-<a href="https://www.linkedin.com/in/gabriel-meira-de-oliveira">
+</div>
 
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+---
 
-</a>
+## Currently
+
+- Improving my skills in Java and Spring Boot.
+- Developing backend applications with C# and .NET.
+- Exploring software architecture and design patterns.
+- Working with REST APIs and relational databases.
+- Building projects to improve my development skills.
+
+---
+
+## Let's Connect
+
+<div align="center">
 
 <a href="https://github.com/gabrielmeiradeoliveira">
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<br><br>
+<a href="SEU_LINKEDIN_AQUI">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=gabrielmeiradeoliveira&style=for-the-badge&color=7AA2F7"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=gabrielmeiradeoliveira&style=flat-square&color=539BF5&label=Profile+Views" alt="Profile Views"/>
 
 </div>
 
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B26,100:7AA2F7&height=140&section=footer"/>
-
-</p>
